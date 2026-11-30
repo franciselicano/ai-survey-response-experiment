@@ -1,4 +1,4 @@
-# AI Authorship and Survey Response Rates
+# AI-Generated Survey Response Rates
 
 A cluster-randomized experimental design examining whether AI-authored survey invitations affect student survey response rates relative to human-authored invitations.
 
