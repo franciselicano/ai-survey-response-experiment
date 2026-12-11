@@ -2,7 +2,7 @@
 
 ## Project Materials
 
-**Individual contributions:** Independently designed and implemented the cluster-level matched-pair randomization procedure and independently conducted the covariate balance assessment, simulation-based power analysis, and randomization inference.
+**Individual contributions:** Independently designed and conducted the cluster-level matched-pair randomization procedure, covariate balance assessment, simulation-based power analysis, and randomization inference.
 
 - [Presentation Deck](Presentation.pdf) *(Individual contributions: Slides 5–11)*
 - [Research Report](ai-survey-response-experiment.pdf) *(Finalizing – randomization inference, conclusion, appendix sections pending)*
