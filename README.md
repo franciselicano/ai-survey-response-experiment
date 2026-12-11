@@ -4,7 +4,7 @@
 
 **Individual contributions:** Independently designed and implemented the cluster-level matched-pair randomization procedure and independently conducted covariate balance assessment, simulation-based power analysis, and randomization inference.
 
-- [Presentation Deck](Team%203_DATASCI241_Final%20Presentation.pdf)
+- [Presentation Deck](Presentation.pdf)
 - [Research Report](ai-survey-response-experiment.pdf) *(Finalizing – randomization inference, conclusion, appendix sections pending)*
   - [R Markdown](ai-survey-response-experiment.Rmd)
 
