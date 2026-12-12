@@ -9,17 +9,17 @@
   - [R Markdown](ai-survey-response-experiment.Rmd)
 
 ## Biggest Learnings
-1. Randomization Inference
+**1. Randomization Inference**
    
    I really enjoyed learning how randomization inference enables exact hypothesis testing without relying on an assumed parametric distribution for the test statistic. Over the holidays, I'm planning to explore bootstrapping, which is a similar approach that can be used for observational data.
+
+**2. Randomization Inference Must Match the Randomization Restrictions**
    
-2. Blocking
+   Randomization inference reassignments need to match the randomization design, in this experiment specifically it was cluster-level matched-pair randomization. If this was not maintained in the reassignments, the generated null randomization distribution would not be representative of the true null distribution, and any p-values calculated from this would be incorrect.
    
-   I literally saw how important blocking was. Had we not done cluster-level matched pair blocking, with response rate proving to be strongly correlated with our output variable (response rate), the distribution seen in randomization inference would have been much wider, meaning higher standard errors, lower precision, and lower power to detect if the treatment had an effect.
+**3. Importance of Blocking**
    
-4. Randomization Inference Must Match the Randomization Restrictions
-   
-   Otherwise, the generated null randomization distribution would not be representative to the true distribution
+   I literally saw how important blocking was in maximizing the power of the experiment for detecting a statistically significant treatment effect. With cohort age proving to be strongly correlated with the output variable (survey response rate), had we not done cluster-level matched pair blocking by cohort age and MIDS/MICS program, the null distribution, observed through randomization inference, would have been much wider, meaning a higher standard error, lower precision, and thus lower power.
    
 ## Description
 
