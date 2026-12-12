@@ -19,8 +19,13 @@
    
 **3. Importance of Blocking**
    
-   I literally saw how important blocking was in maximizing the power of the experiment for detecting a statistically significant treatment effect. With cohort age proving to be strongly correlated with the output variable (survey response rate), had we not done cluster-level matched pair blocking by cohort age and MIDS/MICS program, the null distribution, observed through randomization inference, would have been much wider, meaning a higher standard error, resulting in lower precision and power.
+   I literally saw how important blocking was in maximizing the power of the experiment for detecting a statistically significant treatment effect. With cohort age proving to be strongly correlated with the output variable (survey response rate) - where survey response rates decreased as cohort age increased. Had we not done cluster-level matched pair blocking by cohort age and MIDS/MICS program, our null randomization distribution would have contained permutations where all the younger cohorts were assigned to test and all older cohorts assigned to control and vice versa, resulting in a wider distribution (i.e. higher standard error), which means lower precision and lower power to detect statistical significance.
    
+**4. Statistically Significant vs Statistically Significan and Meaningfully Relevant**
+   
+   Granted that the statistical power for our 24 cluster experiment was low, which may have caused our failure to detect a treatment effect. I actually half-jokingly floated the idea of making either the human- or AI- authored message really bad so that we can have a finding that rejects H0 - but also this would not have been reflective of real life! Our exact p-values were so high, 0.80 at the overall-level and 1.00  at the program-level (1.00 - wow, how "unlucky"; our observed average treatment estimates were "extremely un-extreme") that maybe there really was no treatment effect or at least one that is meaningful. In my not so vast experience, most hypotheses that are generated reasonably achieve statistical significance (i.e. a difference that likely didn't just happen by chance), but even with statistical significance, the question is whether the difference is relevant to you. If there would be a +/- 3 pp effect on response rates between human- and AI- authored surveys, many people would care, but if the difference is just 0.10 pp effect (just as an example, our observed effect was actually higher than this), then most people would probably decide authorship agnostic of the statistically significant treatment effect.
+
+
 ## Description
 
 A cluster-randomized experiment examining whether AI-authored survey invitations affect student survey response rates relative to human-authored invitations.
