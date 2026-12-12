@@ -11,11 +11,11 @@
 ## Biggest Learnings
 **1. Randomization Inference**
    
-   I really enjoyed learning how randomization inference enables exact hypothesis testing without relying on an assumed parametric distribution for the test statistic. Over the holidays, I'm planning to explore bootstrapping, which is a similar approach that can be used for observational data.
+   I really enjoyed learning how randomization inference (1) enables exact rather than approximate hypothesis testing and (2) does not rely on an assumed parametric distribution for the test statistic. Over the holidays, I'm planning to explore bootstrapping, which is a similar approach that can be used for observational data.
 
 **2. Randomization Inference Must Match the Randomization Restrictions**
    
-   Randomization inference reassignments need to match the randomization design, in this experiment specifically it was cluster-level matched-pair randomization. If this was not maintained in the reassignments, the generated null randomization distribution would not be representative of the true null distribution, and any p-values calculated from this would be incorrect.
+   Randomization inference reassignments need to match the randomization design, in this experiment specifically it was cluster-level matched-pair randomization. If this was not maintained in the reassignments, the generated null randomization distribution would not be representative of the true null distribution, and any p-values calculated from this would be inaccurate.
    
 **3. Importance of Blocking**
    
