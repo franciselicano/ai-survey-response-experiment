@@ -11,13 +11,15 @@
 ## Biggest Learnings
 1. Randomization Inference
    
-I really enjoyed learning how randomization inference enables exact hypothesis testing without relying on an assumed parametric distribution for the test statistic. Over the holidays, I'm planning to explore bootstrapping, which is a similar approach that can be used for observational data.
+   I really enjoyed learning how randomization inference enables exact hypothesis testing without relying on an assumed parametric distribution for the test statistic. Over the holidays, I'm planning to explore bootstrapping, which is a similar approach that can be used for observational data.
    
 2. Blocking
    
-I literally saw how important blocking was. Had we not done cluster-level matched pair blocking, with response rate proving to be strongly correlated with our output variable (response rate), the distribution seen in randomization inference would have been much wider, meaning higher standard errors, lower precision, and lower power to detect if the treatment had an effect.
+   I literally saw how important blocking was. Had we not done cluster-level matched pair blocking, with response rate proving to be strongly correlated with our output variable (response rate), the distribution seen in randomization inference would have been much wider, meaning higher standard errors, lower precision, and lower power to detect if the treatment had an effect.
    
-4. Randomization Inference Reflecting the Treatment Randomization
+4. Randomization Inference Must Match the Randomization Restrictions
+   
+   Otherwise, the generated null randomization distribution would not be representative to the true distribution
    
 ## Description
 
