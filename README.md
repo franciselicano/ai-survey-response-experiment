@@ -11,7 +11,7 @@
 ## Biggest Learnings
 **1. Randomization Inference**
    
-   I really enjoyed learning how randomization inference (1) enables exact rather than approximate hypothesis testing and (2) does not rely on an assumed parametric distribution for the test statistic. Over the holidays, I'm planning to explore bootstrapping, which is a similar approach that can be used for observational data.
+   I really enjoyed learning how randomization inference enables exact hypothesis testing that does not rely on an assumed parametric distribution for the test statistic. Over the holidays, I'm planning to explore bootstrapping, which is a similar approach that can be used for observational data.
 
 **2. Randomization Inference Must Match the Randomization Restrictions**
    
