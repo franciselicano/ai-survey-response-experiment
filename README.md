@@ -4,7 +4,7 @@
 
 **Individual contributions:** Independently designed and conducted the cluster-level matched-pair randomization procedure, covariate balance assessment, simulation-based power analysis, and randomization inference.
 
-- [Presentation Deck](Presentation.pdf) *(Individual contributions: Slides 5–11)*
+- [Presentation Deck](Presentation.pdf) *(Individual contributions: Slides 5–11, covering matched-pair blocking, results analysis, and power analysis)*
 - [Research Report](ai-survey-response-experiment.pdf) *(Finalizing – randomization inference, conclusion, appendix sections pending)*
   - [R Markdown](ai-survey-response-experiment.Rmd)
 
