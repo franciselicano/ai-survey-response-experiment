@@ -15,7 +15,7 @@
 
 **2. Randomization Inference Must Match the Randomization Restrictions**
    
-   Randomization inference reassignments need to match the randomization design, in this experiment specifically it was cluster-level matched-pair randomization. If this was not maintained in the reassignments, the generated null randomization distribution would not be representative of the true null distribution, and any p-values calculated from this would be inaccurate.
+   Randomization inference reassignments need to match the randomization design, specifically cluster-level matched-pair randomization in this experiment. If this was not maintained in the reassignments, the generated randomization distribution would not be representative of the true null distribution, and the p-value obtained would be inaccurate.
    
 **3. Importance of Blocking**
    
