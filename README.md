@@ -19,7 +19,7 @@
    
 **3. Importance of Blocking**
    
-   I literally saw how important blocking was in maximizing the power of the experiment for detecting a statistically significant treatment effect. With cohort age proving to be strongly correlated with the output variable (survey response rate), had we not done cluster-level matched pair blocking by cohort age and MIDS/MICS program, the null distribution, observed through randomization inference, would have been much wider, meaning a higher standard error, lower precision, and thus lower power.
+   I literally saw how important blocking was in maximizing the power of the experiment for detecting a statistically significant treatment effect. With cohort age proving to be strongly correlated with the output variable (survey response rate), had we not done cluster-level matched pair blocking by cohort age and MIDS/MICS program, the null distribution, observed through randomization inference, would have been much wider, meaning a higher standard error, resulting in lower precision and power.
    
 ## Description
 
