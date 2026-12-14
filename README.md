@@ -10,6 +10,21 @@
   - Individual contributions: Most of experimental details; All of statistical methods, power analysis, and experimental results
   - [R Markdown](Research-Report.Rmd)
 
+## Description
+
+A cluster-randomized experiment examining whether AI-authored survey invitations affect student survey response rates relative to human-authored invitations.
+
+The experiment used cluster-level matched-pair randomization across 24 MIDS and MICS Slack cohort channels. The project includes experimental design, cluster-level treatment assignment, covariate balance assessment, simulation-based power analysis, and randomization inference respecting the cluster-level matched-pair design.
+
+## Methods
+
+- Cluster-randomized experimental design
+- Matched-pair randomization
+- Covariate balance assessment
+- Randomization inference
+- Simulation-based power analysis
+- Binomial response modeling
+
 ## Biggest Learnings
 **1. Randomization Inference**
    
@@ -26,19 +41,3 @@
 **4. Statistically Significant vs Statistically Significan and Meaningfully Relevant**
    
    Granted that the statistical power for our 24 cluster experiment was low, which may have caused our failure to detect a treatment effect. I actually half-jokingly floated the idea of making either the human- or AI- authored message really bad so that we can have a finding that rejects H0 - but also this would not have been reflective of real life! Our exact p-values were so high, 0.81 at the overall-level and 1.00  at the program-level (1.00 - wow, how "unlucky"; our observed average treatment estimates were "extremely un-extreme") that maybe there really was no treatment effect or at least one that is meaningful. In my not so vast experience, most hypotheses that are generated reasonably achieve statistical significance (i.e. a difference that likely didn't just happen by chance), but even with statistical significance, the question is whether the difference is relevant to you. If there would be a +/- 3 pp effect on response rates between human- and AI- authored surveys, many people would care, but if the difference is just 0.10 pp effect (just as an example, our observed effect was actually higher than this), then most people would probably decide authorship agnostic of the statistically significant treatment effect.
-
-
-## Description
-
-A cluster-randomized experiment examining whether AI-authored survey invitations affect student survey response rates relative to human-authored invitations.
-
-The experiment used cluster-level matched-pair randomization across 24 MIDS and MICS Slack cohort channels. The project includes experimental design, cluster-level treatment assignment, covariate balance assessment, simulation-based power analysis, and randomization inference respecting the cluster-level matched-pair design.
-
-## Methods
-
-- Cluster-randomized experimental design
-- Matched-pair randomization
-- Covariate balance assessment
-- Randomization inference
-- Simulation-based power analysis
-- Binomial response modeling
