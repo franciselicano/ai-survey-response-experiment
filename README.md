@@ -42,4 +42,4 @@ The experiment used cluster-level matched-pair randomization across 24 MIDS and 
 
    In my opinion, Statistics is especially important when you have small sample sizes because it guards against making inferences from observations which are really just a product of random chance. In my experience, observations based on very large sample sizes usually are statistically significant (i.e. the likelihood that your observation is just due to random chance is very low). With large sample sizes, the more important question becomes what is a meaningful observation for you. In this experiment, is a 1 pp difference in response rate relevant to you or would it have to be a 10 pp difference to be relevant.
 
-   I actually half-jokingly floated the idea with my team of making either the human- or AI- authored message really bad so that we can have a finding that rejects H0 - but this would not have been reflective of surveys in real life!
+   I actually half-jokingly floated the idea with my team of making either the human- or AI- authored message really bad so that we can have a finding that rejects H0 - but this would not have been very realistic!
