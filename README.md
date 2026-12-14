@@ -1,13 +1,17 @@
 # Effect of AI-Authored Survey Invitations on Response Rates
 
+## Contributions
+
+**My contributions:** Matched-pair cluster randomization, covariate balance assessment, power analysis, and entire analysis of experimental results (including descriptive statistics and randomization inference)
+
+**Teammates' contributions:** Slack message development, survey design and distribution, data collection, summarization of student scheduling preferences from survey to inform future course offerings
+
 ## Project Materials
 
-**Individual contributions:** Cluster-level matched-pair randomization, covariate balance assessment, power analysis, and experimental results including randomization inference
-
 - [Presentation Deck](Presentation.pdf)
-  - Individual contributions: Slides 5–11, covering matched-pair blocking, results analysis, and power analysis
+  - My contributions: Slides 5–11, covering matched-pair blocking, results analysis, and power analysis
 - [Research Report](Research-Report.pdf)
-  - Individual contributions: Most of experimental details; All of statistical methods, power analysis, and experimental results
+  - My contributions: Most of the Experimental Design section; All of the Statistical Methods, Power Analysis, and Experimental Results sections
   - [R Markdown](Research-Report.Rmd)
 
 ## Description
