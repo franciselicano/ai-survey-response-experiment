@@ -25,7 +25,7 @@ The experiment used cluster-level matched-pair randomization across 24 MIDS and 
 - Matched-pair cluster randomization (blocking)
 - Covariate balance assessment
 - Treatment effect estimation
-- Exact randomization inference
+- Randomization inference
 - Simulation-based power analysis using binomial response model
 
 ## Biggest Learnings
