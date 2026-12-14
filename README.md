@@ -1,4 +1,4 @@
-# Effect of AI-Authored Survey Invitations on Response Rates
+# A/B Test: Effect of AI-Authored Survey Invitations on Response Rates
 
 ## Contributions
 
