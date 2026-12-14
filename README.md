@@ -2,13 +2,13 @@
 
 ## Project Materials
 
-**Individual contributions:** Independently designed and conducted the cluster-level matched-pair randomization procedure, covariate balance assessment, simulation-based power analysis, results analysis including randomization inference.
+**Individual contributions:** Cluster-level matched-pair randomization, covariate balance assessment, power analysis, and experimental results including randomization inference
 
 - [Presentation Deck](Presentation.pdf)
   - Individual contributions: Slides 5–11, covering matched-pair blocking, results analysis, and power analysis
 - [Research Report](Research-Report.pdf)
   - Individual contributions: Most of experimental details; All of statistical methods, power analysis, and experimental results
-- [R Markdown](Research-Report.Rmd)
+  - [R Markdown](Research-Report.Rmd)
 
 ## Biggest Learnings
 **1. Randomization Inference**
