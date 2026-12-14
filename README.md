@@ -22,12 +22,11 @@ The experiment used cluster-level matched-pair randomization across 24 MIDS and 
 
 ## Methods
 
-- Cluster-randomized experimental design
-- Matched-pair randomization
+- Matched-pair cluster randomization (blocking)
 - Covariate balance assessment
-- Randomization inference
-- Simulation-based power analysis
-- Binomial response modeling
+- Treatment effect estimation
+- Exact randomization inference
+- Simulation-based power analysis using binomial response model
 
 ## Biggest Learnings
 **1. Randomization Inference**
@@ -44,6 +43,6 @@ The experiment used cluster-level matched-pair randomization across 24 MIDS and 
    
 **4. Statistically Significant vs Statistically Significant and Meaningfully Relevant**
 
-   In my opinion, Statistics is especially important when you have small sample sizes because it guards against making inferences from observations which are really just a product of random chance. In my experience, observations based on very large sample sizes usually are statistically significant (i.e. the likelihood that your observation is just due to random chance is very low). With large sample sizes, the more important question becomes what is a meaningful observation for you. In this experiment, is a 1 pp difference in response rate relevant to you or would it have to be a 10 pp difference to be relevant.
+   Statistics is important for guarding against invalid generalizations (those which are just a product of random chance), which are more likely to happen when you only have a few independent data points. In my experience, generalizations based on a relatively high number of data points are usually statistically significant — i.e. a generalization is likely valid since it's based on so many independent data points. After confirming the validity or a generalization, the important question becomes, what threshold of what's being measured matters to me — do I only care if there is a 0.5 pp, 5 pp, or 10 pp change in survey response rate?
 
-   I actually half-jokingly floated the idea with my team of making either the human- or AI- authored message really bad so that we can have a finding that rejects H0 - but this would not have been very realistic!
+   I actually half-jokingly floated the idea with my team of making either the human- or AI- authored message really bad so that we can reject H0 — but this would not have been very realistic!
