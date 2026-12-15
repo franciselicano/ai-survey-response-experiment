@@ -40,9 +40,3 @@ The experiment used cluster-level matched-pair randomization across 24 MIDS and 
 **3. Importance of Blocking**
    
    I literally saw how important blocking was in maximizing the power of the experiment for detecting a statistically significant treatment effect. With cohort age proving to be strongly correlated with the output variable (survey response rate) - where survey response rates decreased as cohort age increased. Had we not done cluster-level matched pair blocking by cohort age and MIDS/MICS program, our null randomization distribution would have contained permutations where all the younger cohorts were assigned to test and all older cohorts assigned to control and vice versa, resulting in a wider distribution (i.e. higher standard error), which means lower precision and lower power to detect statistical significance.
-   
-**4. Statistically Significant vs Practical Significance**
-
-   Statistics helps guard against drawing conclusions based on differences that may simply be due to random chance, which can produce larger differences when working with relatively few independent observations. In my experience, with a relatively large number of independent observations, even very small differences can be statistically significant. However, statistical significance alone doesn't tell us whether a difference is meaningful. An equally important question is: How large a difference would actually matter to me? Would I care about a 0.5 pp, 5 pp, or 10 pp increase in survey response rates?
-   
-   I actually half-jokingly floated the idea with my team of making either the human- or AI-authored message really bad (and the other really good) so that we could report a statistically significant finding — but this would not have been very realistic!
