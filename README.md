@@ -2,7 +2,7 @@
 
 ## Contributions
 
-**My contributions:** Matched-pair cluster randomization, covariate balance assessment, power analysis, and the entire analysis of experimental results (including descriptive statistics and randomization inference)
+**My contributions:** Matched-pair cluster randomization, covariate balance assessment, power analysis, and analysis of experimental results
 
 **Teammates' contributions:** Survey invitation development, survey design and distribution, data collection, and summarization of student scheduling preferences from survey to inform future course offerings
 
