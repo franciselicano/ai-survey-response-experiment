@@ -4,7 +4,7 @@
 
 **My contributions:** Matched-pair cluster randomization, covariate balance assessment, power analysis, and analysis of experimental results
 
-**Teammates' contributions:** Survey invitation development, survey design and distribution, data collection, and summarization of student scheduling preferences from survey to inform future course offerings
+**Teammates' contributions:** Survey invitation development, survey design and distribution, and data collection
 
 ## Project Materials
 
